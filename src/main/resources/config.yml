@@ -1,0 +1,22 @@
+source:
+  # Dropbox direct-download link. Use dl=1.
+  url: "https://www.dropbox.com/s/EXAMPLE/resource-pack.zip?dl=1"
+
+conversion:
+  # Initially the converter validates and prepares version-specific copies.
+  # It does NOT invent or delete shader/model files.
+  output-directory: "converted"
+  supported-versions:
+    - "1.20.1"
+    - "1.21.1"
+    - "1.21.3"
+    - "1.21.4"
+  fallback-version: "1.21.4"
+  max-download-mb: 256
+  max-entry-mb: 64
+  max-total-unpacked-mb: 512
+
+dispatch:
+  delay-ticks: 40
+  required: false
+  # SHA-1 is calculated from each generated ZIP.
